@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<!--
+    ==========================================================
+    LANDING PAGE AA21 TOURS & TRAVEL (biro umrah fiktif)
+    Tugas MK Program Web Aplikasi Haji dan Umrah
+    Dosen   : Andriyanto
+    Nama    : Muhammad Ardiyansyah
+    NIM     : 2530211046
+    Prodi   : Manajemen Haji dan Umrah - IAI Ma'arif Darul Fikri Indramayu
+    ==========================================================
+-->
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AA21 Tours & Travel - Paket Umrah Awal Ramadan 1448 H, Paket Silver & Gold. Hotel dekat masjid, manasik intensif, muthawwif berpengalaman.">
+    <title>AA21 Tours & Travel - Paket Umrah Awal Ramadan</title>
+
+    <!-- Font dari Google Fonts: Playfair Display (judul) & Poppins (teks biasa) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Ikon dari Font Awesome (bukan framework, hanya kumpulan ikon) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- File CSS buatan sendiri -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ================= 1. TOP BAR (strip info paling atas) ================= -->
+    <div class="topbar">
+        <div class="container topbar-inner">
+            <div class="topbar-left">
+                <span><i class="fa-solid fa-moon"></i> Promo Umrah Awal Ramadan 1448 H</span>
+                <span class="hide-mobile"><i class="fa-solid fa-calendar-check"></i> Keberangkatan Desember 2026 – Februari 2027</span>
+            </div>
+            <div class="topbar-right">
+                <a href="mailto:muhammadardiyansyah46@gmail.com"><i class="fa-solid fa-envelope"></i> muhammadardiyansyah46@gmail.com</a>
+                <a href="https://wa.me/6285342614686" target="_blank" class="topbar-wa"><i class="fa-brands fa-whatsapp"></i> 085342614686</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= 2. NAVBAR (menu navigasi, menempel di atas) ================= -->
+    <nav class="navbar" id="navbar">
+        <div class="container navbar-inner">
+            <!-- Logo -->
+            <a href="#beranda" class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-kaaba"></i></span>
+                <span class="logo-text">
+                    <strong>AA21 <span class="text-gold">TOURS</span></strong>
+                    <small>& Travel Umrah & Haji</small>
+                </span>
+            </a>
+
+            <!-- Daftar menu. Di HP menu ini disembunyikan & dibuka lewat tombol ☰ -->
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#paket">Paket</a></li>
+                <li><a href="#fasilitas">Fasilitas</a></li>
+                <li><a href="#galeri">Galeri</a></li>
+                <li><a href="#testimoni">Testimoni</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+                <li class="nav-cta-mobile">
+                    <a href="https://wa.me/6285342614686?text=Assalamu'alaikum%20AA21%20Tours%20%26%20Travel,%20saya%20ingin%20konsultasi%20paket%20Umrah" target="_blank" class="btn btn-gold btn-block">
+                        <i class="fa-brands fa-whatsapp"></i> Konsultasi WhatsApp
+                    </a>
+                </li>
+            </ul>
+
+            <!-- Tombol WA (tampil di laptop) -->
+            <a href="https://wa.me/6285342614686?text=Assalamu'alaikum%20AA21%20Tours%20%26%20Travel,%20saya%20ingin%20konsultasi%20paket%20Umrah" target="_blank" class="btn btn-gold nav-cta">
+                <i class="fa-brands fa-whatsapp"></i> Hubungi via WA
+            </a>
+
+            <!-- Tombol hamburger (tampil di HP) -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ================= 3. HERO / BANNER PROMO ================= -->
+    <section class="hero pattern" id="beranda">
+        <!-- Hiasan lengkungan islami (gambar SVG) di sisi kanan -->
+        <svg class="hero-arch" viewBox="0 0 600 700" fill="none" aria-hidden="true">
+            <path d="M300 50C150 150 50 300 50 650H550C550 300 450 150 300 50Z" stroke="#D4AF37" stroke-width="3"/>
+            <circle cx="300" cy="220" r="80" stroke="#D4AF37" stroke-width="2"/>
+            <path d="M300 100L310 140L350 150L310 160L300 200L290 160L250 150L290 140Z" fill="#D4AF37"/>
+        </svg>
+
+        <div class="container hero-grid">
+            <!-- Kolom kiri: teks utama -->
+            <div class="hero-text reveal">
+                <span class="badge-outline"><i class="fa-solid fa-award"></i> Promo Spesial Awal Ramadan 1448 H</span>
+                <span class="eyebrow">AA21 Tours & Travel Present</span>
+                <h1>Wujudkan Perjalanan Suci <span class="text-gradient">Umrah Khusyuk & Amanah</span></h1>
+
+                <blockquote class="hero-quote">
+                    <p>"Umrahku Karena Allah, Mudahan Berkah Sejahtera"</p>
+                    <cite>— Sahabat Terbaik Perjalanan Ibadah Anda</cite>
+                </blockquote>
+
+                <p class="hero-desc">
+                    Raih keutamaan umrah di bulan Ramadan yang pahalanya setara haji bersama Rasulullah ﷺ (HR. Bukhari & Muslim).
+                    Hotel dekat masjid, bimbingan manasik intensif, dan muthawwif berpengalaman.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#paket" class="btn btn-gold btn-lg">Pilih Paket Umrah <i class="fa-solid fa-arrow-right"></i></a>
+                    <button class="btn btn-outline btn-lg" data-paket="Ramadan"><i class="fa-solid fa-calendar-plus"></i> Daftar Sekarang</button>
+                </div>
+
+                <div class="hero-chips">
+                    <span><i class="fa-solid fa-plane-departure"></i> Direct Saudia Airlines</span>
+                    <span><i class="fa-solid fa-hotel"></i> Hotel Dekat Masjid</span>
+                    <span><i class="fa-solid fa-gift"></i> Free Ziarah Thaif</span>
+                </div>
+            </div>
+
+            <!-- Kolom kanan: kartu promo harga -->
+            <div class="hero-card reveal">
+                <div class="hero-card-head">
+                    <span class="pill-gold">Paket Unggulan</span>
+                    <h3>Umrah Awal Ramadan 1448 H</h3>
+                    <p>Estimasi berangkat awal Februari 2027 • Kuota terbatas!</p>
+                </div>
+                <div class="price-box">
+                    <small>Mulai dari</small>
+                    <div class="price">Rp 42.900.000 <span>/ orang</span></div>
+                    <span class="pill-green"><i class="fa-solid fa-circle-check"></i> Program 12 Hari PP</span>
+                </div>
+                <ul class="check-list">
+                    <li><i class="fa-solid fa-circle-check"></i> Tiket PP Saudia Airlines (direct)</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Hotel ★5 Makkah & ★4 Madinah</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Sahur & buka puasa menu Nusantara</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Manasik 2x & muthawwif berpengalaman</li>
+                </ul>
+                <button class="btn btn-gold btn-block" data-paket="Ramadan"><i class="fa-solid fa-paper-plane"></i> Daftar / Konsultasi Gratis</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 4. STATISTIK / TRUST BADGES ================= -->
+    <section class="stats">
+        <div class="container stats-grid">
+            <div class="stat-item"><i class="fa-solid fa-handshake-angle"></i><h4>100% Amanah</h4><p>Layanan jujur & terpercaya</p></div>
+            <div class="stat-item"><i class="fa-solid fa-user-tie"></i><h4>Pembimbing Ahli</h4><p>Sesuai sunnah & syariat</p></div>
+            <div class="stat-item"><i class="fa-solid fa-passport"></i><h4>Visa & Tiket Pasti</h4><p>Dokumen diurus tim kami</p></div>
+            <div class="stat-item"><i class="fa-solid fa-heart-circle-check"></i><h4>Pelayanan Prima</h4><p>Melayani sepenuh hati</p></div>
+        </div>
+    </section>
+
+    <!-- ================= 5. TENTANG KAMI ================= -->
+    <section class="section" id="tentang">
+        <div class="container about-grid">
+            <!-- Kotak visual (bisa diganti foto kantor: <img src="img/kantor.jpg">) -->
+            <div class="about-visual reveal">
+                <div class="about-frame pattern">
+                    <i class="fa-solid fa-kaaba"></i>
+                    <p>AA21 Tours & Travel</p>
+                </div>
+                <div class="about-badge">
+                    <strong>1.500+</strong>
+                    <span>Jemaah telah diberangkatkan*</span>
+                </div>
+            </div>
+
+            <div class="about-text reveal">
+                <span class="section-tag">Tentang Kami</span>
+                <h2 class="section-title left">Mitra Ibadah Anda Menuju Tanah Suci</h2>
+                <p>
+                    AA21 Tours & Travel adalah biro perjalanan ibadah umrah dan haji yang berkomitmen
+                    memberikan pelayanan amanah, nyaman, dan sesuai tuntunan syariat. Kami mendampingi
+                    jemaah sejak konsultasi, pengurusan dokumen, manasik, hingga kembali ke tanah air.
+                </p>
+                <div class="visi-misi">
+                    <div>
+                        <h4><i class="fa-solid fa-eye"></i> Visi</h4>
+                        <p>Menjadi biro umrah pilihan keluarga Indonesia yang amanah dan profesional.</p>
+                    </div>
+                    <div>
+                        <h4><i class="fa-solid fa-bullseye"></i> Misi</h4>
+                        <p>Memberi bimbingan ibadah yang benar, layanan transparan, dan kenyamanan jemaah.</p>
+                    </div>
+                </div>
+                <small class="note">*Angka contoh untuk keperluan tugas.</small>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 6. PAKET UMRAH ================= -->
+    <section class="section bg-sand" id="paket">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-tag">Pilihan Paket & Harga</span>
+                <h2 class="section-title">Paket Perjalanan Umrah AA21</h2>
+                <p class="section-sub">Pilih paket yang paling sesuai dengan kebutuhan dan kenyamanan keluarga Anda.</p>
+            </div>
+
+            <div class="paket-grid">
+                <!-- Paket Silver -->
+                <div class="paket-card reveal">
+                    <div class="paket-body">
+                        <div class="paket-top"><span class="pill-grey">Standard Comfort</span><span class="paket-durasi">12 Hari</span></div>
+                        <h3>Paket Silver</h3>
+                        <p class="paket-desc">Ibadah nyaman, hemat, dan berkah</p>
+                        <div class="paket-price">
+                            <small>Harga paket</small>
+                            <strong>Rp 35.000.000</strong><span>/ orang (quad)</span>
+                            <em><i class="fa-solid fa-calendar"></i> Desember 2026</em>
+                        </div>
+                        <ul class="paket-list">
+                            <li><i class="fa-solid fa-check"></i><span><b>Makkah:</b> Hotel ★3 setaraf (±700 m)</span></li>
+                            <li><i class="fa-solid fa-check"></i><span><b>Madinah:</b> Wardat Arnayan / setaraf</span></li>
+                            <li><i class="fa-solid fa-check"></i><span><b>Maskapai:</b> Saudia / Garuda (ekonomi)</span></li>
+                            <li><i class="fa-solid fa-check"></i><span>Manasik 2x sebelum berangkat</span></li>
+                            <li><i class="fa-solid fa-check"></i><span>Free ziarah Thaif & city tour</span></li>
+                            <li><i class="fa-solid fa-check"></i><span>Perlengkapan umrah standar</span></li>
+                        </ul>
+                    </div>
+                    <button class="btn btn-green btn-block" data-paket="Silver"><i class="fa-solid fa-cart-shopping"></i> Pesan Paket Silver</button>
+                </div>
+
+                <!-- Paket Ramadan (UNGGULAN) -->
+                <div class="paket-card featured reveal">
+                    <div class="ribbon"><i class="fa-solid fa-moon"></i> Paket Utama • Paling Diminati</div>
+                    <div class="paket-body">
+                        <div class="paket-top"><span class="pill-gold-soft">Ramadan Spesial</span><span class="paket-durasi">12 Hari</span></div>
+                        <h3>Umrah Awal Ramadan</h3>
+                        <p class="paket-desc">Ibadah di 10 hari pertama Ramadan 1448 H</p>
+                        <div class="paket-price">
+                            <small>Harga paket</small>
+                            <strong class="text-gradient">Rp 42.900.000</strong><span>/ orang (quad)</span>
+                            <em><i class="fa-solid fa-calendar"></i> Est. awal Februari 2027</em>
+                        </div>
+                        <ul class="paket-list">
+                            <li><i class="fa-solid fa-star"></i><span><b>Makkah:</b> Pullman Zamzam / setaraf ★5</span></li>
+                            <li><i class="fa-solid fa-star"></i><span><b>Madinah:</b> Al Aqeeq Madinah / setaraf ★4</span></li>
+                            <li><i class="fa-solid fa-star"></i><span><b>Maskapai:</b> Saudia Airlines direct</span></li>
+                            <li><i class="fa-solid fa-star"></i><span>Sahur & iftar menu Nusantara</span></li>
+                            <li><i class="fa-solid fa-star"></i><span>Muthawwif & tour leader dari Indonesia</span></li>
+                            <li><i class="fa-solid fa-star"></i><span>Free ziarah Thaif + perlengkapan premium</span></li>
+                        </ul>
+                    </div>
+                    <button class="btn btn-gold btn-block" data-paket="Ramadan"><i class="fa-solid fa-gem"></i> Pesan Paket Ramadan</button>
+                </div>
+
+                <!-- Paket Gold -->
+                <div class="paket-card reveal">
+                    <div class="paket-body">
+                        <div class="paket-top"><span class="pill-grey">VIP Experience</span><span class="paket-durasi">12 Hari</span></div>
+                        <h3>Paket Gold</h3>
+                        <p class="paket-desc">Kenyamanan ekstra dekat masjid utama</p>
+                        <div class="paket-price">
+                            <small>Harga paket</small>
+                            <strong>Rp 38.500.000</strong><span>/ orang (quad)</span>
+                            <em><i class="fa-solid fa-calendar"></i> Desember 2026 / Januari 2027</em>
+                        </div>
+                        <ul class="paket-list">
+                            <li><i class="fa-solid fa-check"></i><span><b>Makkah:</b> Hotel ★4/5 dekat Masjidil Haram</span></li>
+                            <li><i class="fa-solid fa-check"></i><span><b>Madinah:</b> Hotel ★4 dekat Masjid Nabawi</span></li>
+                            <li><i class="fa-solid fa-check"></i><span><b>Maskapai:</b> Saudia / Garuda direct</span></li>
+                            <li><i class="fa-solid fa-check"></i><span>Manasik 2x + bimbingan eksklusif</span></li>
+                            <li><i class="fa-solid fa-check"></i><span>Bus VIP AC & handling bandara</span></li>
+                            <li><i class="fa-solid fa-check"></i><span>Perlengkapan premium eksklusif</span></li>
+                        </ul>
+                    </div>
+                    <button class="btn btn-green btn-block" data-paket="Gold"><i class="fa-solid fa-cart-shopping"></i> Pesan Paket Gold</button>
+                </div>
+            </div>
+
+            <p class="note center">Harga dapat berubah mengikuti kurs dan ketersediaan seat. Jadwal Ramadan menyesuaikan penetapan awal Ramadan.</p>
+
+            <!-- Simulasi biaya: dihitung otomatis oleh js/script.js -->
+            <div class="simulasi reveal">
+                <div class="simulasi-head">
+                    <span class="section-tag">Simulasi Biaya</span>
+                    <h3>Hitung Estimasi Biaya Umrah Keluarga Anda</h3>
+                </div>
+                <div class="simulasi-grid">
+                    <div>
+                        <label for="simPaket">Pilih Paket</label>
+                        <select id="simPaket" class="input">
+                            <option value="Silver">Paket Silver (Rp 35.000.000)</option>
+                            <option value="Ramadan" selected>Umrah Awal Ramadan (Rp 42.900.000)</option>
+                            <option value="Gold">Paket Gold (Rp 38.500.000)</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label>Jumlah Jemaah</label>
+                        <div class="counter">
+                            <button type="button" id="btnMinus">−</button>
+                            <span id="simJumlah">1</span>
+                            <button type="button" id="btnPlus">+</button>
+                        </div>
+                    </div>
+                    <div class="simulasi-total">
+                        <small>Total Estimasi</small>
+                        <strong id="simTotal">Rp 42.900.000</strong>
+                        <button class="btn btn-gold btn-sm btn-block" id="simBooking">Lanjut Booking</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 7. FASILITAS ================= -->
+    <section class="section" id="fasilitas">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-tag">Fasilitas Lengkap</span>
+                <h2 class="section-title">Fasilitas Unggulan Jemaah</h2>
+                <p class="section-sub">Semua kebutuhan ibadah Anda telah kami siapkan secara menyeluruh dan profesional.</p>
+            </div>
+            <div class="fasilitas-grid">
+                <div class="fasilitas-card reveal"><div class="icon-box"><i class="fa-solid fa-plane"></i></div><h3>Tiket Pesawat PP</h3><p>Maskapai Saudia Airlines / Garuda Indonesia tanpa transit panjang.</p></div>
+                <div class="fasilitas-card reveal"><div class="icon-box"><i class="fa-solid fa-hotel"></i></div><h3>Hotel Nyaman</h3><p>Lokasi strategis di Makkah & Madinah, ramah lansia dan keluarga.</p></div>
+                <div class="fasilitas-card reveal"><div class="icon-box"><i class="fa-solid fa-bus"></i></div><h3>Bus AC Full</h3><p>Armada bus nyaman selama ziarah Makkah, Madinah, dan Thaif.</p></div>
+                <div class="fasilitas-card reveal"><div class="icon-box"><i class="fa-solid fa-user-graduate"></i></div><h3>Muthawwif Profesional</h3><p>Membimbing tata cara ibadah sesuai tuntunan sunnah Nabi ﷺ.</p></div>
+                <div class="fasilitas-card reveal"><div class="icon-box"><i class="fa-solid fa-book-quran"></i></div><h3>Manasik Intensif</h3><p>Teori dan praktik manasik 2x sebelum keberangkatan.</p></div>
+                <div class="fasilitas-card reveal"><div class="icon-box"><i class="fa-solid fa-suitcase-rolling"></i></div><h3>Perlengkapan Lengkap</h3><p>Koper, kain ihram/mukena, tas paspor, buku doa, dan seragam.</p></div>
+                <div class="fasilitas-card reveal"><div class="icon-box"><i class="fa-solid fa-utensils"></i></div><h3>Makan 3x Sehari</h3><p>Menu cita rasa Nusantara; saat Ramadan berupa sahur & iftar.</p></div>
+                <div class="fasilitas-card reveal"><div class="icon-box"><i class="fa-solid fa-shield-heart"></i></div><h3>Asuransi Perjalanan</h3><p>Perlindungan kesehatan & perjalanan selama di Tanah Suci.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 8. KEUNGGULAN + ALUR PENDAFTARAN ================= -->
+    <section class="section bg-dark pattern" id="keunggulan">
+        <div class="container keunggulan-grid">
+            <div class="reveal">
+                <span class="section-tag tag-gold">Mengapa Memilih Kami</span>
+                <h2 class="section-title left light">Komitmen Kami Melayani Ibadah Anda dengan Hati</h2>
+                <p class="text-muted-light">AA21 Tours & Travel mengutamakan ketenangan, keamanan, dan kenyamanan jemaah di setiap proses perjalanan.</p>
+
+                <div class="keunggulan-item">
+                    <span class="circle-gold"><i class="fa-solid fa-shield-halved"></i></span>
+                    <div><h4>Kepastian Keberangkatan</h4><p>Tiket ready PNR, visa diproses cepat, jadwal terjamin.</p></div>
+                </div>
+                <div class="keunggulan-item">
+                    <span class="circle-gold"><i class="fa-solid fa-users"></i></span>
+                    <div><h4>Pendampingan 24 Jam</h4><p>Tim handling siap melayani dari tanah air hingga kembali pulang.</p></div>
+                </div>
+                <div class="keunggulan-item">
+                    <span class="circle-gold"><i class="fa-solid fa-file-invoice-dollar"></i></span>
+                    <div><h4>Harga Transparan</h4><p>Rincian biaya jelas di awal, tanpa biaya tersembunyi.</p></div>
+                </div>
+            </div>
+
+            <div class="langkah-card reveal">
+                <h3>Langkah Mudah Pendaftaran</h3>
+                <ol class="langkah-list">
+                    <li><span>1</span><div><h5>Konsultasi & Pilih Paket</h5><p>Hubungi kami via WhatsApp untuk konsultasi jadwal dan paket.</p></div></li>
+                    <li><span>2</span><div><h5>Pendaftaran & DP</h5><p>Isi formulir dan bayar DP untuk mengamankan seat.</p></div></li>
+                    <li><span>3</span><div><h5>Dokumen & Manasik</h5><p>Serahkan paspor dan ikuti manasik sesuai jadwal.</p></div></li>
+                    <li><span>4</span><div><h5>Berangkat ke Tanah Suci</h5><p>Terbang bersama rombongan menuju Makkah & Madinah.</p></div></li>
+                </ol>
+                <a href="https://wa.me/6285342614686?text=Assalamu'alaikum%20AA21%20Tours,%20saya%20ingin%20tanya%20syarat%20pendaftaran%20umrah" target="_blank" class="btn btn-gold btn-block">
+                    <i class="fa-brands fa-whatsapp"></i> Konsultasi Syarat & Dokumen
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 9. GALERI ================= -->
+    <section class="section" id="galeri">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-tag">Galeri</span>
+                <h2 class="section-title">Momen Ibadah Bersama AA21</h2>
+                <p class="section-sub">Dokumentasi perjalanan jemaah di Tanah Suci (ilustrasi untuk tugas).</p>
+            </div>
+            <div class="galeri-grid">
+                <figure class="galeri-item big reveal"><img src="img/makkah.jpg" alt="Jemaah di depan Ka'bah, Masjidil Haram, Makkah" loading="lazy"><figcaption>Masjidil Haram, Makkah</figcaption></figure>
+                <figure class="galeri-item reveal"><img src="img/madinah.jpg" alt="Pelataran Masjid Nabawi, Madinah" loading="lazy"><figcaption>Masjid Nabawi, Madinah</figcaption></figure>
+                <figure class="galeri-item reveal"><img src="img/manasik.jpg" alt="Bimbingan manasik jemaah di Tanah Suci" loading="lazy"><figcaption>Manasik Jemaah</figcaption></figure>
+                <figure class="galeri-item reveal"><img src="img/jabal-rahmah.jpg" alt="Ziarah Jabal Rahmah" loading="lazy"><figcaption>Ziarah Jabal Rahmah</figcaption></figure>
+                <figure class="galeri-item reveal"><img src="img/iftar.jpg" alt="Buka puasa bersama di Masjidil Haram" loading="lazy"><figcaption>Iftar Ramadan</figcaption></figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 10. TESTIMONI ================= -->
+    <section class="section bg-sand" id="testimoni">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-tag">Kesan Jemaah</span>
+                <h2 class="section-title">Apa Kata Jemaah AA21</h2>
+                <p class="contoh-label"><i class="fa-solid fa-circle-info"></i> Testimoni & nama di bawah ini fiktif — contoh untuk keperluan tugas.</p>
+            </div>
+            <div class="testi-grid">
+                <div class="testi-card reveal">
+                    <div class="stars">★★★★★</div>
+                    <p>"Alhamdulillah umrah bersama AA21 sangat berkesan. Pembimbingnya sabar dan hotel dekat sekali dengan pelataran masjid."</p>
+                    <div class="testi-user"><span class="avatar">H</span><div><h5>H. Ahmad & Keluarga</h5><small>Jemaah Paket Silver (contoh)</small></div></div>
+                </div>
+                <div class="testi-card reveal">
+                    <div class="stars">★★★★★</div>
+                    <p>"Umrah saat Ramadan luar biasa. Sahur dan buka puasa disiapkan rapi, kami bisa fokus tarawih di Masjidil Haram."</p>
+                    <div class="testi-user"><span class="avatar gold">S</span><div><h5>Hj. Siti Rahmah</h5><small>Jemaah Paket Ramadan (contoh)</small></div></div>
+                </div>
+                <div class="testi-card reveal">
+                    <div class="stars">★★★★★</div>
+                    <p>"Awalnya ragu memilih travel, tapi AA21 membuktikan profesionalisme. Manasiknya jelas dan dipandu detail."</p>
+                    <div class="testi-user"><span class="avatar">M</span><div><h5>Bpk. Muhammad Fadhil</h5><small>Jemaah Paket Gold (contoh)</small></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 11. FAQ (klik pertanyaan untuk membuka jawaban) ================= -->
+    <section class="section" id="faq">
+        <div class="container narrow">
+            <div class="section-head">
+                <span class="section-tag">Tanya Jawab</span>
+                <h2 class="section-title">Pertanyaan yang Sering Diajukan</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">Apa saja syarat dokumen pendaftaran umrah? <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="faq-answer"><p>Paspor asli (masa berlaku minimal 7 bulan), fotokopi KTP & KK, buku nikah (suami istri), akta kelahiran (anak), pas foto, dan bukti vaksin meningitis.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Berapa DP untuk booking seat? <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="faq-answer"><p>DP mulai Rp 5.000.000 per orang untuk mengunci seat dan hotel. Pelunasan paling lambat 30 hari sebelum keberangkatan.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Kapan tepatnya keberangkatan Umrah Awal Ramadan? <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="faq-answer"><p>Perkiraan awal Februari 2027 (awal Ramadan 1448 H). Tanggal pasti diumumkan setelah penetapan awal Ramadan dan konfirmasi maskapai.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Apakah lansia mendapat pendampingan khusus? <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="faq-answer"><p>Ya. Muthawwif dan petugas kami memberi asistensi khusus untuk lansia, termasuk kursi roda (opsional) dan hotel yang mudah diakses.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Apakah harga sudah termasuk visa? <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="faq-answer"><p>Sudah termasuk visa umrah, tiket PP, hotel, makan, transportasi, muthawwif, dan perlengkapan. Belum termasuk paspor dan pengeluaran pribadi.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 12. KONTAK + FORM PENDAFTARAN ================= -->
+    <section class="section bg-sand" id="kontak">
+        <div class="container kontak-grid">
+            <div class="reveal">
+                <span class="section-tag">Kontak</span>
+                <h2 class="section-title left">Siap Berangkat ke Tanah Suci?</h2>
+                <p>Hubungi tim kami untuk konsultasi gratis. Isi formulir, pesan Anda langsung terkirim ke WhatsApp kami.</p>
+                <ul class="kontak-list">
+                    <li><span class="icon-box small"><i class="fa-brands fa-whatsapp"></i></span><div><b>WhatsApp</b><a href="https://wa.me/6285342614686" target="_blank">085342614686</a></div></li>
+                    <li><span class="icon-box small"><i class="fa-solid fa-envelope"></i></span><div><b>Email</b><a href="mailto:muhammadardiyansyah46@gmail.com">muhammadardiyansyah46@gmail.com</a></div></li>
+                    <li><span class="icon-box small"><i class="fa-solid fa-clock"></i></span><div><b>Jam Layanan</b><span>Senin – Sabtu, 08.00 – 17.00</span></div></li>
+                </ul>
+            </div>
+
+            <!-- Formulir: saat dikirim, JavaScript menyusun pesan & membuka WhatsApp -->
+            <form class="form-card reveal" id="formDaftar">
+                <h3><i class="fa-solid fa-kaaba"></i> Formulir Pendaftaran</h3>
+                <label for="nama">Nama Lengkap *</label>
+                <input type="text" id="nama" class="input" placeholder="Sesuai KTP / paspor" required>
+
+                <label for="hp">Nomor WhatsApp *</label>
+                <input type="tel" id="hp" class="input" placeholder="Contoh: 08123456789" required>
+
+                <div class="form-row">
+                    <div>
+                        <label for="paket">Paket</label>
+                        <select id="paket" class="input">
+                            <option value="Silver">Paket Silver</option>
+                            <option value="Ramadan" selected>Umrah Awal Ramadan</option>
+                            <option value="Gold">Paket Gold</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="jumlah">Jumlah Jemaah</label>
+                        <input type="number" id="jumlah" class="input" min="1" max="50" value="1">
+                    </div>
+                </div>
+
+                <div class="form-total">Estimasi: <strong id="formTotal">Rp 42.900.000</strong></div>
+                <button type="submit" class="btn btn-gold btn-block"><i class="fa-brands fa-whatsapp"></i> Kirim via WhatsApp</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ================= 13. FOOTER ================= -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <a href="#beranda" class="logo"><span class="logo-icon"><i class="fa-solid fa-kaaba"></i></span><span class="logo-text"><strong>AA21 <span class="text-gold">TOURS</span></strong></span></a>
+                <p class="footer-quote">"Umrahku Karena Allah, Mudahan Berkah Sejahtera"</p>
+                <div class="sosmed">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4>Navigasi</h4>
+                <ul>
+                    <li><a href="#tentang">Tentang Kami</a></li>
+                    <li><a href="#paket">Paket Umrah</a></li>
+                    <li><a href="#fasilitas">Fasilitas</a></li>
+                    <li><a href="#galeri">Galeri</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Program</h4>
+                <ul>
+                    <li>Umrah Awal Ramadan 1448 H</li>
+                    <li>Paket Silver 12 Hari</li>
+                    <li>Paket Gold 12 Hari</li>
+                </ul>
+            </div>
+            <div>
+                <h4>Hubungi Kami</h4>
+                <ul>
+                    <li><i class="fa-brands fa-whatsapp"></i> <a href="https://wa.me/6285342614686" target="_blank">085342614686</a></li>
+                    <li><i class="fa-solid fa-envelope"></i> <a href="mailto:muhammadardiyansyah46@gmail.com">muhammadardiyansyah46@gmail.com</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; <span id="tahun">2026</span> AA21 Tours & Travel (biro fiktif). Seluruh konten hanya untuk keperluan tugas kuliah.</p>
+            <p class="footer-tugas">Tugas MK Program Web Aplikasi Haji dan Umrah – Muhammad Ardiyansyah (2530211046)</p>
+        </div>
+    </footer>
+
+    <!-- ================= MODAL (jendela pop-up) PENDAFTARAN ================= -->
+    <div class="modal" id="modal">
+        <div class="modal-box">
+            <div class="modal-head">
+                <h3><i class="fa-solid fa-kaaba"></i> Formulir Pendaftaran Umrah</h3>
+                <button class="modal-close" id="modalClose" aria-label="Tutup"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <form id="formModal" class="modal-body">
+                <label for="mNama">Nama Lengkap *</label>
+                <input type="text" id="mNama" class="input" placeholder="Sesuai KTP / paspor" required>
+                <label for="mHp">Nomor WhatsApp *</label>
+                <input type="tel" id="mHp" class="input" placeholder="Contoh: 08123456789" required>
+                <div class="form-row">
+                    <div>
+                        <label for="mPaket">Paket</label>
+                        <select id="mPaket" class="input">
+                            <option value="Silver">Paket Silver</option>
+                            <option value="Ramadan">Umrah Awal Ramadan</option>
+                            <option value="Gold">Paket Gold</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="mJumlah">Jumlah</label>
+                        <input type="number" id="mJumlah" class="input" min="1" max="50" value="1">
+                    </div>
+                </div>
+                <div class="form-total">Estimasi: <strong id="mTotal">Rp 42.900.000</strong></div>
+                <button type="submit" class="btn btn-gold btn-block"><i class="fa-brands fa-whatsapp"></i> Kirim Pendaftaran via WhatsApp</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Tombol WhatsApp melayang di pojok kanan bawah -->
+    <a href="https://wa.me/6285342614686?text=Assalamu'alaikum%20AA21%20Tours%20%26%20Travel,%20saya%20ingin%20bertanya%20paket%20Umrah" target="_blank" class="wa-float" aria-label="Chat WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- File JavaScript diletakkan di akhir agar halaman tampil lebih dulu -->
+    <script src="js/script.js"></script>
+</body>
+</html>
