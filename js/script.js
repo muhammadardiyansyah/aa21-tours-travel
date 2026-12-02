@@ -1,11 +1,5 @@
-/* =========================================================
-   SCRIPT.JS - Interaksi Landing Page AA21 Tours & Travel
-   Tugas MK Program Web Aplikasi Haji dan Umrah
-   Muhammad Ardiyansyah (2530211046)
-   ========================================================= */
-
 // ---------- 1. DATA HARGA PAKET ----------
-// Jika harga berubah, cukup ubah angka di sini.
+
 const HARGA = {
     Silver: 35000000,
     Ramadan: 42900000,
